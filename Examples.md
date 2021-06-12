@@ -1,12 +1,18 @@
 #examples
 All file used/ downloaded in this tutorial are deposed in folder "data".
 HMM wrapper
-for downloading hmm profiles you can use the same csv file as for clans/families downloading. For hmm profiles you can use also file with the only first column with family names. The header is obligatory. 
+
+For downloading hmm profiles you can use the same csv file as for clans/families downloading. For hmm profiles you can use also file with the only first column with family names. The header is obligatory. 
 ```python3
 import hmm_download
 df = hmm_download.load_data("data/pfam-seq.csv")
 families = hmm_download.get_names(df)
 hmm_download.download_hmm(families)
+```
+You can download hmm profiles of a few familes directly from a list of pfam accession numbers.
+```python3
+family = ["PF00042"] #globin accession number
+hmm_download.download_hmm(family)
 ```
 The hmm profile flatfile downloaded from pfam could be wraped into object. The metod get_length() returns the number of positions in the profile. 
 ```python3
@@ -34,7 +40,7 @@ You can print out the object
 ```python3
 print(str(hmmObj))
 ```
-The output of code above
+First a few lines of output of code above
 ```python3
 M - match emmision I - insert emmision T - state transition length =107
 0	M	{'A': 2.61238, 'C': 4.6652, 'D': 2.90035, 'E': 2.58371, 'F': 3.40111, 'G': 3.24748, 'H': 3.72403, 'I': 2.7102, 'K': 2.54322, 'L': 2.36402, 'M': 3.69264, 'N': 3.13736, 'P': 3.53515, 'Q': 3.009, 'R': 2.70022, 'S': 2.65142, 'T': 2.85255, 'V': 2.54643, 'W': 5.22806, 'Y': 3.67926}
