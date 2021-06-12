@@ -9,9 +9,9 @@ df = hmm_download.load_data("data/pfam-seq.csv")
 families = hmm_download.get_names(df)
 hmm_download.download_hmm(families)
 ```
-You can download hmm profiles of a few familes directly from a list of pfam accession numbers.
+You can download hmm profiles of a few families directly from a list of pfam accession numbers.
 ```python3
-family = ["PF00042"] #globin accession number
+family = ["PF00042", "PF00002"] #globin and 7tm_2 pfam accession numbers
 hmm_download.download_hmm(family)
 ```
 The hmm profile flatfile downloaded from pfam could be wraped into object. The metod get_length() returns the number of positions in the profile. 
