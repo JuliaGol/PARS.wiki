@@ -1,7 +1,7 @@
 #examples
 All used/downloaded files in this tutorial are deposed in folder "data".
-HMM wrapper
-
+## HMM wrapper
+### Downloading and modifying HMM files
 For downloading hmm profiles you can use the same csv file as for clans/families downloading. For hmm profiles you can use also file with the only first column with family names. The header is obligatory. 
 ```python3
 import hmm_download
@@ -69,3 +69,4 @@ The modified (or not) object could be writen to a file for further analysis.
 ```python3 
 hmmObj.file_format("hmm_folder/test.hmm")
 ```
+### Automatic search by hmmsearch and hmmerscan
