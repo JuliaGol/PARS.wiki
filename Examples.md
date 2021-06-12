@@ -69,4 +69,4 @@ The modified (or not) object could be writen to a file for further analysis.
 ```python3 
 hmmObj.file_format("hmm_folder/test.hmm")
 ```
-### Automatic search by hmmsearch and hmmerscan
+### Search by hmmsearch and hmmerscan and automatisation
