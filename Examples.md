@@ -17,7 +17,10 @@ hmm_download.download_hmm(family, "hmm_folder")
 The hmm profile flatfile downloaded from pfam could be wraped into object. The metod get_length() returns the number of positions in the profile. 
 ```python3
 import hammer_to_object
-hmmObj = hammer_to_object.file_to_object("data/PF00042.hmm")
+hmmObj = hammer_to_object.file_to_object("import hammer_to_object
+hmmObj = hammer_to_object.file_to_object("hmm_folder/PF00042.hmm")
+print(hmmObj.get_length())
+/PF00042.hmm")
 print(hmmObj.get_length())
 ```
 The output of code above
