@@ -91,10 +91,10 @@ In folder example_hmm are files: PF00042.hmm "PF00002.hmm and in folder example_
 in data folder. Outputs as always are in data/outs.   
 ```python3
 import hmm_autosearch
-hmm_autosearch.automatic_search("example_hmm", "example_fasta", "out", "search")
+hmm_autosearch.automatic_search("hmm_folder", "fasta_folder", "outsearch", "search")
 ```
 For scan mode you can use following command. This function includes preparing files for the hmmscan by hmmpress.
 ```python3
 import hmm_autosearch
-hmm_autosearch.automatic_search("example_hmm", "example_fasta", "out", "scan")
+hmm_autosearch.automatic_search("hmm_folder", "fasta_folder", "outscan", "scan")
 ```
