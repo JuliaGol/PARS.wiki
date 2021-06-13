@@ -5,8 +5,8 @@ All used/downloaded files in this tutorial are deposed in folder "data". Outputs
 For downloading hmm profiles you can use the same csv file as for clans/families downloading. For downloading hmm profiles you can use also file with only first column with family names. The header is obligatory. 
 ```python3
 import hmm_download
-df = hmm_download.load_data("data/pfam-seq.csv")
-families = hmm_download.get_names(df)
+list = hmm_download.load_data("data/pfam-seq.csv")
+families = hmm_download.get_names(list)
 hmm_download.download_hmm(families, "hmm_folder")
 ```
 You can download hmm profiles of a few families directly from a list of pfam accession numbers.
