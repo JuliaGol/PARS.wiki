@@ -1,5 +1,5 @@
 #examples
-All used/downloaded files in this tutorial are deposed in folder "data".
+All used/downloaded files in this tutorial are deposed in folder "data". Outputs are deposed in folder data/outs.
 ## HMM wrapper
 ### Downloading and modifying HMM files
 For downloading hmm profiles you can use the same csv file as for clans/families downloading. For hmm profiles you can use also file with the only first column with family names. The header is obligatory. 
@@ -83,6 +83,18 @@ For basic analisys by hmmsearch first prepare files by hmmpress, the use hmmscan
 import hmmer_command
 #prepare files
 hmmer_command.HMMpressCommandline(path="hmmpress", hmm_file="hmm_folder/PF00042.hmm")
-#perform analises
+#perform analisys
 hmmer_command.HMMscanCommandline(o="out/hem.hmmscanout",hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
+```
+We can also perform automaitic analisys: all hmm files vs all fasta file. For using mode search type following lines. 
+In folder example_hmm are files: PF00042.hmm "PF00002.hmm and in folder example_fasta are files: example_gprot.fasta and example_hem.fasta which you can easly find
+in data folder. Outputs as always are in data/outs.   
+```python3
+import hmm_autosearch
+hmm_autosearch.automatic_search("example_hmm", "example_fasta", "out", "search")
+```
+For scan mode you can use following command. This function includes preparing files for the hmmscan by hmmpress.
+```python3
+import hmm_autosearch
+hmm_autosearch.automatic_search("example_hmm", "example_fasta", "out", "scan")
 ```
