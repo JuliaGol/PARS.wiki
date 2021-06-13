@@ -73,3 +73,16 @@ The modified (or not) object could be writen to a file for further analysis.
 hmmObj.file_format("hmm_folder/test.hmm")
 ```
 ### Search by hmmsearch and hmmerscan and automatisation
+For basic analisys by hmmsearch you can use following command. To use more parameters see documentation.  
+```python3
+import hmmer_command
+hmmer_command.HMMsearchCommandline(o="out/hem.hmmsearchout", hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
+```
+For basic analisys by hmmsearch first prepare files by hmmpress, the use hmmscan as in the example. To use more parameters see documentation.  
+```python3
+import hmmer_command
+#prepare files
+hmmer_command.HMMpressCommandline(path="hmmpress", hmm_file="hmm_folder/PF00042.hmm")
+#perform analises
+hmmer_command.HMMscanCommandline(o="out/hem.hmmscanout",hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
+```
