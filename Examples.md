@@ -76,15 +76,15 @@ hmmObj.file_format("hmm_folder/test.hmm")
 For basic analisys by hmmsearch you can use following command. To use more parameters see documentation.  
 ```python3
 import hmmer_command
-hmmer_command.HMMsearchCommandline(o="out/hem.hmmsearchout", hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
+hmmer_command.hmmsearch(o="out/hem.hmmsearchout", hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
 ```
 For basic analisys by hmmsearch first prepare files by hmmpress, the use hmmscan as in the example. To use more parameters see documentation.  
 ```python3
 import hmmer_command
 #prepare files
-hmmer_command.HMMpressCommandline(path="hmmpress", hmm_file="hmm_folder/PF00042.hmm")
+hmmer_command.hmmpress(path="hmmpress", hmm_file="hmm_folder/PF00042.hmm")
 #perform analisys
-hmmer_command.HMMscanCommandline(o="out/hem.hmmscanout",hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
+hmmer_command.hmmscan(o="out/hem.hmmscanout", hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
 ```
 We can also perform automaitic analisys: all hmm files vs all fasta file. For using mode search type following lines. 
 In folder example_hmm are files: PF00042.hmm "PF00002.hmm and in folder example_fasta are files: example_gprot.fasta and example_hem.fasta which you can easly find
