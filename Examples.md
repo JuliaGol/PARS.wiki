@@ -202,7 +202,7 @@ As mentioned above, we can also download family data to the object as follows:
 Globin =PfamFamily(‘PF00042’)
 ```
 
-let's see all information stored in that object
+let's see all information stored in this object
 ```python3
 Globin.__dict__
 
@@ -232,4 +232,20 @@ full =Globin.get_full()
 seed = Globin.get_seed()
 tree = Globin.get_tree()
 architectures = Globin.get_architectures()
+```
+We can do this also for Rfam families by class RfamFamily.
+```python3
+Riboswitch=RfamFamily('RF01739')
+Riboswitch.__dict__
+```
+Output:
+```python3
+{'db': 'rfam',
+ 'access': 'RF01739',
+ 'short_name': 'glnA',
+ 'type': 'family',
+ 'go_ref': ['GO:0070406'],
+ 'so_ref': ['SO:0000035'],
+ 'pubmed_ref': ['18787703', '20230605', '21282981'],
+ 'pdb_ref': ['5DDR', '5DDQ', '5DDP']}
 ```
