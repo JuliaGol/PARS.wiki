@@ -249,3 +249,9 @@ Output:
  'pubmed_ref': ['18787703', '20230605', '21282981'],
  'pdb_ref': ['5DDR', '5DDQ', '5DDP']}
 ```
+and now for rest of data:
+```python3
+alignment=Riboswitch.get_sequences()
+tree=Riboswitch.get_tree()
+architectures=Riboswitch.get_architectures()
+```
