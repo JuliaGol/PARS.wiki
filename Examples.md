@@ -199,12 +199,12 @@ for other useful functions check the documentation of the xfam_to module.
 
 As mentioned above, we can also download family data to the object as follows: 
 ```ython3
-globin =PfamFamily(‘PF00042’)
+Globin =PfamFamily(‘PF00042’)
 ```
 
 let's see all information stored in that object
 ```python3
-globin.__dict__
+Globin.__dict__
 
 Output:
 {'db': 'pfam',
@@ -228,8 +228,8 @@ Output:
 ```
 We can download also alignments and tree presented in previous section by:
 ```python3
-full = PfamFamily.get_full(‘PF00042’)
-seed = PfamFamily.get_seed(‘PF00042’)
-tree = PfamFamily.get_tree(‘PF00042’)
-architectures = PfamFamily.get_architectures(‘PF00042’)
+full =Globin.get_full()
+seed = Globin.get_seed()
+tree = Globin.get_tree()
+architectures = Globin.get_architectures()
 ```
