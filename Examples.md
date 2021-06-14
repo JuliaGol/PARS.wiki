@@ -115,6 +115,7 @@ The result is fully compatible with the [SeqIO package](https://biopython.org/wi
 
 
 **Pfam tree**
+
 Similar to the pfam sequences the tree of the family can be downloaded in the Phylo format from Biopython package. Users can specify if they wish to download the newick format into the file.
 To download the tree of the globin family:
 ```python3
@@ -124,6 +125,7 @@ globin_tree = family_tree(‘PF00042’)
 The result is fully compatible with the [Phylo package](https://biopython.org/wiki/Phylo)
 
 **Alternative terms**
+
 Sometimes we don’t have the accession name of the family. With get_alternative function, we can obtain the accession name with the only id, or get id with the only accession.
 To get the accession for globin:
 ```python3
@@ -137,6 +139,7 @@ Output is:
 ```
 
 **GO terms**
+
 pfam_sequences can also obtain all GO terms which users can find on pfam family website. They are represented as a set of string GO terms.
 To get GO terms fot he family:
 ```python3
