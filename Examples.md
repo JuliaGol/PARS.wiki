@@ -114,6 +114,21 @@ globin_seqs = family_seq(‘PF00042’, form='fasta', type='full')
 ```
 The result is fully compatible with the [SeqIO package](https://biopython.org/wiki/SeqIO)
 
+**Rfam sequences**
+Rfam sequences
+
+rfamily_seq will automatically download all sequences in format specified by the user:
+
+*fasta, stockholm format in SeqIO object
+Sequences can be downloaded or downloaded and saved as file.
+
+To download all sequences in Glutamine riboswitch family in fasta format type:
+```python3
+riboswitch_seq = rfamily_seq(‘RF01739’, form='fasta')
+```
+
+The result is fully compatible with the [SeqIO package]
+
 
 **Pfam tree**
 
