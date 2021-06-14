@@ -1,2 +1,2 @@
 
-To read the documnetation click here: [documentation](https://owczarekp.github.io/PARS/ ) 
+To read the documentation click here: [documentation](https://owczarekp.github.io/PARS/ ) 
