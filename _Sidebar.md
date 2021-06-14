@@ -1,6 +1,6 @@
 # [Home](Home)
 # [Installation](Installation)
-# [Dokumentation](Dokumentation)
+# [Documentation](Documentation)
 # [Examples](Examples)
  ## HMM
 ### Downloading and modifying HMM files
