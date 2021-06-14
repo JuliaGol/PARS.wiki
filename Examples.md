@@ -193,11 +193,4 @@ Output:
 ```python3
 ['5DDR', '5DDQ', '5DDP']
 ```
-for other useful functions chceck documentation of xfam_to module.
-
-
-r_pubmed=rfam_to_pubmed()
-
-the output will be:
-
-for other useful functions chceck documentation of xfam_to module.
+for other useful functions check the documentation of the xfam_to module.
