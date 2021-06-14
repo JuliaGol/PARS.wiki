@@ -204,9 +204,9 @@ globin =PfamFamily(‘PF00042’)
 
 let's see all information stored in that object
 ```python3
-globin.__dict__```
+globin.__dict__
+
 Output:
-```python3
 {'db': 'pfam',
  'access': 'PF00042',
  'short_name': 'Globin',
