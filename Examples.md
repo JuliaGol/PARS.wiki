@@ -125,7 +125,7 @@ To download all sequences of Glutamine riboswitch family in fasta format type:
 riboswitch_seq = rfamily_seq(‘RF01739’, form='fasta')
 ```
 
-The result is fully compatible with the [SeqIO package]
+The result is fully compatible with the [SeqIO package](https://biopython.org/wiki/SeqIO)
 
 
 **Pfam tree**
