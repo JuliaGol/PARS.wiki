@@ -194,3 +194,40 @@ Output:
 ['5DDR', '5DDQ', '5DDP']
 ```
 for other useful functions check the documentation of the xfam_to module.
+
+**Families Classes**
+
+As mentioned above, we can also download family data to the object as follows: 
+```ython3
+globin =PfamFamily(‘PF00042’)
+```
+
+let's see all information stored in that object
+```python3
+globin.__dict__```
+Output:
+```python3
+{'db': 'pfam',
+ 'access': 'PF00042',
+ 'short_name': 'Globin',
+ 'type': 'Domain',
+ 'seed_len': 73,
+ 'full_len': 10097,
+ 'avarage_len': 99.6,
+ 'avarage_id': 21.0,
+ 'avarage_coverage': 37.14,
+ 'changestatus': 'Changed',
+ 'description': 'Globin',
+ 'go_ref': ['GO:0020037'],
+ 'so_ref': ['SO:0000417'],
+ 'pubmed_ref': ['3656444', '6292840', '2448639', '9108146'],
+ 'pdb_ref': ['3G4W',
+  '3TM9',
+  '3MOU',
+  '1G09',...]}
+```
+now we can fetch also alignments and tree presented in previous section by:
+PfamFamily.get_full()
+PfamFamily.get_seed()
+PfamFamily.get_tree()
+PfamFamily.get_architectures()
