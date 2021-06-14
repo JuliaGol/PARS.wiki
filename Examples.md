@@ -255,3 +255,35 @@ alignment=Riboswitch.get_sequences()
 tree=Riboswitch.get_tree()
 architectures=Riboswitch.get_architectures()
 ```
+**Clans classes**
+
+PARS also provides classes for working with Pfam/Rfam classes. Let's use it with Globin-like clan.
+```python3
+Globinclan = PfamClan('CL0090')
+Globinclan.__dict__
+```
+Otput:
+```python3
+{'db': 'pfam',
+ 'access': 'CL0090',
+ 'short_name': 'Globin',
+ 'type': 'clan',
+ 'scop_id': '46458',
+ 'description': 'Globin-like',
+ 'pdb_ref': ['3BRP',
+  '4GZG',
+  '1A9W',
+  '1MLM',
+  '3HYU',...],
+ 'members': ['PF01152',
+  'PF08678',
+  'PF11563',
+  'PF14361',
+  'PF09385',
+  'PF00042',
+  'PF00502']}
+```
+We can also download architectures, like for PfamFamily by:
+```python3
+architectures = Globinclan.get_architectures()
+```
