@@ -117,12 +117,11 @@ The result is fully compatible with the [SeqIO package](https://biopython.org/wi
 **Rfam sequences**
 Rfam sequences
 
-rfamily_seq will automatically download all sequences in format specified by the user:
-
+rfamily_seq will automatically download all sequences in the format specified by the user:
 *fasta, stockholm format in SeqIO object
 Sequences can be downloaded or downloaded and saved as file.
 
-To download all sequences in Glutamine riboswitch family in fasta format type:
+To download all sequences of Glutamine riboswitch family in fasta format type:
 ```python3
 riboswitch_seq = rfamily_seq(‘RF01739’, form='fasta')
 ```
