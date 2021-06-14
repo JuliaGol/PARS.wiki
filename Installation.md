@@ -3,7 +3,7 @@
 PARS can be installed with pip:
 
 ```
-$ python -m pip install urllib3
+$ python -m pip install PARS
 ```
 Alternatively, you can grab the latest source code from GitHub:
 
