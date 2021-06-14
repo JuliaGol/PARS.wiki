@@ -165,3 +165,14 @@ The output will be:
 ```python3
 ('GO:0051920', 'GO:0055114')
 ```
+**Domains Architectures**
+
+Domain architectures can be downloaded as a list of PfamArchitecture objects by a function family_architectures. PfamArchitecture objects has two important parameters - domains ( a list of domains in architecture) and number_of_sequences. Let's see some architectures of the globin family.
+```python3
+architectures=family_architectures('PF00042')
+print(architectures[:3])
+```
+Output:
+```python3
+[PfamArchitecture(['Globin'], 6185), PfamArchitecture(['Globin', 'FAD_binding_6', 'NAD_binding_1'], 287761), PfamArchitecture(['Globin', 'NAD_binding_1'], 4711)]
+```
