@@ -94,3 +94,44 @@ For scan mode, you can use the following command. This function includes prepari
 import hmm_autosearch
 hmm_autosearch.automatic_search("hmm_folder", "fasta_folder", "outscan", "scan")
 ```
+
+
+## Download pfam info
+
+You can choose one of two option when downloading the information about pfam family: create the class family, which download all data automatically or by the function, which will download only requested information.
+
+**Pfam sequences**
+Pfam sequences will automatically download all sequences format specified by the user:
+* fasta, stockholm, msf format in SeqIO object
+* selex format in str object
+* full or seed format of sequences
+All of these sequences can be downloaded or downloaded and saved as file.
+
+To download all full sequences in globin family in fasta format type:
+```python3
+globin_seqs = family_seq(‘PF00042’, form='fasta', type='full')
+```
+The result is fully compatible with the [SeqIO package](https://biopython.org/wiki/SeqIO)
+
+
+**Pfam tree**
+Similar to the pfam sequences the tree of the family can be downloaded in the Phylo format from Biopython package. Users can specify if they wish to download the newick format into the file.
+To download the tree of the globin family:
+```python3
+globin_tree = family_tree(‘PF00042’)
+```
+
+The result is fully compatible with the [Phylo package](https://biopython.org/wiki/Phylo)
+
+**Alternative terms**
+Sometimes we don’t have the accession name of the family. With get_alternative function, we can obtain the accession name with the only id, or get id with the only accession.
+To get the accession for globin:
+```python3
+globin_acc = get_alternative(‘Globin’) 
+print(globin_acc)
+```
+
+Output is:
+```python3
+ ’PF00042’
+```
