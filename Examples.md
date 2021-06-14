@@ -176,3 +176,28 @@ Output:
 ```python3
 [PfamArchitecture(['Globin'], 6185), PfamArchitecture(['Globin', 'FAD_binding_6', 'NAD_binding_1'], 287761), PfamArchitecture(['Globin', 'NAD_binding_1'], 4711)]
 ```
+**Other Databases references**
+
+Module xfam_to contains useful functions for obtaining all  PDB, SO, PubMed, or GO terms which users can find on Pfam/Rfam family website. They are represented as a list of strings. Let's see some examples
+```python3
+globin_pubmed=pfam_to_pubmed('PF00042')
+```
+Output:
+```python3
+['3656444', '6292840', '2448639', '9108146']
+```
+```python3
+riboswitch_pdb=rfam_to_pdb('RF01739')
+```
+Output:
+```python3
+['5DDR', '5DDQ', '5DDP']
+```
+for other useful functions chceck documentation of xfam_to module.
+
+
+r_pubmed=rfam_to_pubmed()
+
+the output will be:
+
+for other useful functions chceck documentation of xfam_to module.
