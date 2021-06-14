@@ -287,7 +287,7 @@ We can also download architectures, like for PfamFamily by:
 ```python3
 architectures = Globinclan.get_architectures()
 ```
-And last but not least RfamClan class.
+And last but not least RfamClan class. Let's use it with Csr_Rsm_clan
 ```python3
 Csrclan=RfamClan('CL00106')
 Csrclan.__dict__
