@@ -14,7 +14,7 @@ You can download hmm profiles of a few families directly from a list of Pfam acc
 family = ["PF00042", "PF00002"] #globin and 7tm_2 pfam accession numbers
 hmm_download.download_hmm(family, "hmm_folder")
 ```
-The hmm profile flat file downloaded from Pfam could be wrapped into an object. The method get_length() returns the number of positions in the profile. Also, the initial probabilities are counted. 
+The hmm profile flat file downloaded from Pfam could be wrapped into an object. The method get_length() returns the number of positions in the profile (the initial probabilities are counted). 
 ```python3
 import hammer_to_object
 hmmObj = hammer_to_object.file_to_object("hmm_folder/PF00042.hmm")
