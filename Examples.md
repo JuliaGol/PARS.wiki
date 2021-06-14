@@ -226,8 +226,10 @@ Output:
   '3MOU',
   '1G09',...]}
 ```
-now we can fetch also alignments and tree presented in previous section by:
-PfamFamily.get_full()
-PfamFamily.get_seed()
-PfamFamily.get_tree()
-PfamFamily.get_architectures()
+We can download also alignments and tree presented in previous section by:
+```python3
+full = PfamFamily.get_full(‘PF00042’)
+seed = PfamFamily.get_seed(‘PF00042’)
+tree = PfamFamily.get_tree(‘PF00042’)
+architectures = PfamFamily.get_architectures(‘PF00042’)
+```
