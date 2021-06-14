@@ -1,4 +1,3 @@
-#### Installation
 
 PARS can be installed with pip:
 
