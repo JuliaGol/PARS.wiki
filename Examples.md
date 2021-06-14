@@ -1,33 +1,30 @@
 #examples
 All used/downloaded files in this tutorial are deposed in folder "data". Outputs are deposed in folder data/outs.
-## HMM wrapper
+## HMM 
 ### Downloading and modifying HMM files
-For downloading hmm profiles you can use the same csv file as for clans/families downloading. For downloading hmm profiles you can use also file with only first column with family names. The header is obligatory. 
+For downloading hmm profiles you can use the same csv file as for clans/families downloading. For downloading hmm profiles you can use also a file with only the first column with family names. The header is obligatory. 
 ```python3
 import hmm_download
 list = hmm_download.load_data("data/pfam-seq.csv")
 families = hmm_download.get_names(list)
 hmm_download.download_hmm(families, "hmm_folder")
 ```
-You can download hmm profiles of a few families directly from a list of pfam accession numbers.
+You can download hmm profiles of a few families directly from a list of Pfam accession numbers.
 ```python3
 family = ["PF00042", "PF00002"] #globin and 7tm_2 pfam accession numbers
 hmm_download.download_hmm(family, "hmm_folder")
 ```
-The hmm profile flatfile downloaded from pfam could be wraped into object. The metod get_length() returns the number of positions in the profile. Also the initial probabilities are counted. 
+The hmm profile flat file downloaded from Pfam could be wrapped into an object. The method get_length() returns the number of positions in the profile. Also, the initial probabilities are counted. 
 ```python3
 import hammer_to_object
-hmmObj = hammer_to_object.file_to_object("import hammer_to_object
 hmmObj = hammer_to_object.file_to_object("hmm_folder/PF00042.hmm")
 print(hmmObj.get_length())
-/PF00042.hmm")
-print(hmmObj.get_length())
 ```
-The output of a code above.
+The output of the code above.
 ```python3
 111
 ```
-The object could be modified by adding a new position with following match emission probabilities and insert emission probabilities of all aminoacids, and transaction states probabilities of all states represented by a dictionary. All probabilities should be represented as -log0.25 of probability.
+The object could be modified by adding a new position with the following match emission probabilities and insert emission probabilities of all amino acids, and transaction states probabilities of all states represented by a dictionary. All probabilities should be represented as -log0.25 of probability.
 ```python3
 m = {'A': 2.61238, 'C': 4.6652, 'D': 2.90035, 'E': 2.58371, 'F': 3.40111, 'G': 3.24748, 'H': 3.72403, 'I': 2.7102, 'K': 2.54322, 'L': 2.36402, 'M': 3.69264, 'N': 3.13736, 'P': 3.53515, 'Q': 3.009, 'R': 2.70022, 'S': 2.65142, 'T': 2.85255, 'V': 2.54643, 'W': 5.22806, 'Y': 3.67926}
 i = {'A': 2.68618, 'C': 4.42225, 'D': 2.77519, 'E': 2.73123, 'F': 3.46354, 'G': 2.40513, 'H': 3.72494, 'I': 3.29354, 'K': 2.67741, 'L': 2.69355, 'M': 4.2469, 'N': 2.90347, 'P': 2.73739, 'Q': 3.18146, 'R': 2.89801, 'S': 2.37887, 'T': 2.77519, 'V': 2.98518, 'W': 4.58477, 'Y': 3.61503}
@@ -35,15 +32,15 @@ t = {('m', 'm'): 0.36202, ('m', 'i'): 5.18438, ('m', 'd'): 1.21023, ('i', 'm'): 
 hmmObj.add_position(m, i, t)
 hmmObj.get_length()
 ```
-The output of code above
+The output of the code above.
 ```python3
 112
 ```
-You can print out the object
+You can print out the object.
 ```python3
 print(str(hmmObj))
 ```
-First a few lines of output of a code above.
+First a few lines of output of the code above.
 ```python3
 M - match emmision I - insert emmision T - state transition length =112
 0	M	{'A': 2.41012, 'C': 4.57436, 'D': 2.9257, 'E': 2.66767, 'F': 2.91137, 'G': 3.04448, 'H': 3.24838, 'I': 3.00985, 'K': 2.51089, 'L': 2.4397, 'M': 3.76934, 'N': 3.09462, 'P': 3.54502, 'Q': 3.01212, 'R': 3.01928, 'S': 2.73624, 'T': 2.91348, 'V': 2.69511, 'W': 4.52529, 'Y': 3.66582}
@@ -68,17 +65,17 @@ And a few last lines.
 	I	{'A': 2.68618, 'C': 4.42225, 'D': 2.77519, 'E': 2.73123, 'F': 3.46354, 'G': 2.40513, 'H': 3.72494, 'I': 3.29354, 'K': 2.67741, 'L': 2.69355, 'M': 4.2469, 'N': 2.90347, 'P': 2.73739, 'Q': 3.18146, 'R': 2.89801, 'S': 2.37887, 'T': 2.77519, 'V': 2.98518, 'W': 4.58477, 'Y': 3.61503}
 	T	{('m', 'm'): 0.36202, ('m', 'i'): 5.18438, ('m', 'd'): 1.21023, ('i', 'm'): 0.61958, ('i', 'i'): 0.77255, ('d', 'm'): 0.0, ('d', 'd'): None}
 ```
-The modified (or not) object could be write into file for further analysis. 
+The modified (or not) object could be written into a file for further analysis. 
 ```python3 
 hmmObj.file_format("hmm_folder/test.hmm")
 ```
 ### Search by hmmsearch and hmmerscan and automatisation
-For basic analisys by hmmsearch you can use following command. To use more parameters see documentation.  
+For basic analysis, by hmmsearch you can use the following command. To use more parameters see the documentation.  
 ```python3
 import hmmer_command
 hmmer_command.hmmsearch(o="out/hem.hmmsearchout", hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
 ```
-For basic analisys by hmmscan first prepare files by hmmpress, the use hmmscan as in the example. To use more parameters see documentation.  
+For basic analysis by hmmscan first prepare files by hmmpress, the use hmmscan as in the example. To use more parameters see the documentation.  
 ```python3
 import hmmer_command
 #prepare files
@@ -86,14 +83,13 @@ hmmer_command.hmmpress(path="hmmpress", hmm_file="hmm_folder/PF00042.hmm")
 #perform analisys
 hmmer_command.hmmscan(o="out/hem.hmmscanout", hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
 ```
-We can also perform automatic analisys: all hmm files vs all fasta file. For using mode search type following lines. 
-In folder example_hmm are files: PF00042.hmm "PF00002.hmm and in folder example_fasta are files: example_gprot.fasta and example_hem.fasta which you can easly find
-in data folder. Outputs as always are in data/outs.   
+We can also perform the automatic analysis: all hmm files vs all fasta files. For using mode search type the following lines. 
+In the folder example_hmm are files: PF00042.hmm and PF00002.hmm, and in folder example_fasta are files: example_gprot.fasta and example_hem.fasta which you can easily find in the data folder. Outputs as always are in data/outs.  
 ```python3
 import hmm_autosearch
 hmm_autosearch.automatic_search("hmm_folder", "fasta_folder", "outsearch", "search")
 ```
-For scan mode you can use following command. This function includes preparing files for the hmmscan by hmmpress.
+For scan mode, you can use the following command. This function includes preparing files for the hmmscan by hmmpress.
 ```python3
 import hmm_autosearch
 hmm_autosearch.automatic_search("hmm_folder", "fasta_folder", "outscan", "scan")
