@@ -135,3 +135,16 @@ Output is:
 ```python3
  ’PF00042’
 ```
+
+**GO terms**
+pfam_sequences can also obtain all GO terms which users can find on pfam family website. They are represented as a set of string GO terms.
+To get GO terms fot he family:
+```python3
+globin_go = go_terms(’PF00042’)
+print(globin_go)
+```
+
+The output will be:
+```python3
+('GO:0051920', 'GO:0055114')
+```
