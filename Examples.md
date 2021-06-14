@@ -96,7 +96,7 @@ hmm_autosearch.automatic_search("hmm_folder", "fasta_folder", "outscan", "scan")
 ```
 
 
-## Download pfam info
+## Download pfam/rfam info
 
 You can choose one of two option when downloading the information about pfam family: create the class family, which download all data automatically or by the function, which will download only requested information.
 
