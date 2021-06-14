@@ -101,6 +101,7 @@ hmm_autosearch.automatic_search("hmm_folder", "fasta_folder", "outscan", "scan")
 You can choose one of two option when downloading the information about pfam family: create the class family, which download all data automatically or by the function, which will download only requested information.
 
 **Pfam sequences**
+
 Pfam sequences will automatically download all sequences format specified by the user:
 * fasta, stockholm, msf format in SeqIO object
 * selex format in str object
