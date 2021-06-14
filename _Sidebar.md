@@ -2,6 +2,6 @@
 # [Installation](Installation)
 # [Dokumentation](Dokumentation)
 # [Examples](Examples)
- ## HMM wrapper 
+ ## HMM
 ### Downloading and modifying HMM files
 ### Search by hmmsearch and hmmerscan and automatisation
