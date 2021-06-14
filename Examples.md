@@ -287,3 +287,26 @@ We can also download architectures, like for PfamFamily by:
 ```python3
 architectures = Globinclan.get_architectures()
 ```
+And last but not least RfamClan class.
+```python3
+Csrclan=RfamClan('CL00106')
+Csrclan.__dict__
+```
+Output:
+```python3
+{'db': 'rfam',
+ 'access': 'CL00106',
+ 'short_name': 'Csr_Rsm_clan',
+ 'type': 'clan',
+ 'pdb_ref': ['2MF1', '2MF0'],
+ 'members': ['RF00195',
+  'RF00115',
+  'RF00084',
+  'RF00166',
+  'RF02809',
+  'RF02767',
+  'RF00018',
+  'RF02144',
+  'RF01731']}
+```
+
