@@ -257,7 +257,7 @@ architectures=Riboswitch.get_architectures()
 ```
 **Clans classes**
 
-PARS also provides classes for working with Pfam/Rfam classes. Let's use it with Globin-like clan.
+PARS also provides classes for working with Pfam/Rfam clans. Let's use it with a Globin-like clan.
 ```python3
 Globinclan = PfamClan('CL0090')
 Globinclan.__dict__
