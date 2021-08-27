@@ -75,7 +75,7 @@ The output will be:
 
 Domain architectures can be downloaded as a list of PfamArchitecture objects by a function family_architectures. PfamArchitecture objects has two important parameters - domains ( a list of domains in architecture) and number_of_sequences. Let's see some architectures of the globin family.
 ```python3
-architectures=family_architectures('PF00042')
+architectures = family_architectures('PF00042')
 print(architectures[:3])
 ```
 Output:
@@ -86,14 +86,14 @@ Output:
 
 Module xfam_to contains useful functions for obtaining all  PDB, SO, PubMed, or GO terms which users can find on Pfam/Rfam family website. They are represented as a list of strings. Let's see some examples
 ```python3
-globin_pubmed=pfam_to_pubmed('PF00042')
+globin_pubmed = pfam_to_pubmed('PF00042')
 ```
 Output:
 ```python3
 ['3656444', '6292840', '2448639', '9108146']
 ```
 ```python3
-riboswitch_pdb=rfam_to_pdb('RF01739')
+riboswitch_pdb = rfam_to_pdb('RF01739')
 ```
 Output:
 ```python3
@@ -104,8 +104,8 @@ for other useful functions check the documentation of the xfam_to module.
 **Families Classes**
 
 As mentioned above, we can also download family data to the object as follows: 
-```ython3
-Globin =PfamFamily(‘PF00042’)
+```python3
+Globin = PfamFamily(‘PF00042’)
 ```
 
 let's see all information stored in this object
@@ -134,14 +134,15 @@ Output:
 ```
 We can download also alignments and tree presented in previous section by:
 ```python3
-full =Globin.get_full()
+full = Globin.get_full()
 seed = Globin.get_seed()
 tree = Globin.get_tree()
 architectures = Globin.get_architectures()
+hmm = Globin.get_hmm()
 ```
 We can do this also for Rfam families by class RfamFamily.
 ```python3
-Riboswitch=RfamFamily('RF01739')
+Riboswitch = RfamFamily('RF01739')
 Riboswitch.__dict__
 ```
 Output:
@@ -157,9 +158,9 @@ Output:
 ```
 and now for rest of data:
 ```python3
-alignment=Riboswitch.get_sequences()
-tree=Riboswitch.get_tree()
-architectures=Riboswitch.get_architectures()
+alignment = Riboswitch.get_sequences()
+tree = Riboswitch.get_tree()
+architectures = Riboswitch.get_architectures()
 ```
 **Clans classes**
 
@@ -195,7 +196,7 @@ architectures = Globinclan.get_architectures()
 ```
 And last but not least RfamClan class. Let's use it with Csr_Rsm_clan
 ```python3
-Csrclan=RfamClan('CL00106')
+Csrclan = RfamClan('CL00106')
 Csrclan.__dict__
 ```
 Output:
