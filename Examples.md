@@ -16,7 +16,7 @@ All of these sequences can be downloaded or downloaded and saved as file.
 
 To download all full sequences in globin family in fasta format type:
 ```python3
-globin_seqs = family_seq(‘PF00042’, form='fasta', type='full')
+globin_seqs = family_seq('PF00042', form='fasta', type='full')
 ```
 The result is fully compatible with the [SeqIO package](https://biopython.org/wiki/SeqIO)
 
@@ -28,7 +28,7 @@ Sequences can be downloaded or downloaded and saved as file.
 
 To download all sequences of Glutamine riboswitch family in fasta format type:
 ```python3
-riboswitch_seq = rfamily_seq(‘RF01739’, form='fasta')
+riboswitch_seq = rfamily_seq('RF01739', form='fasta')
 ```
 
 The result is fully compatible with the [SeqIO package](https://biopython.org/wiki/SeqIO)
@@ -49,13 +49,13 @@ The result is fully compatible with the [Phylo package](https://biopython.org/wi
 Sometimes we don’t have the accession name of the family. With get_alternative function, we can obtain the accession name with the only id, or get id with the only accession.
 To get the accession for globin:
 ```python3
-globin_acc = get_alternative(‘Globin’) 
+globin_acc = get_alternative('Globin') 
 print(globin_acc)
 ```
 
 Output is:
 ```python3
- ’PF00042’
+ 'PF00042'
 ```
 
 **GO terms**
@@ -63,7 +63,7 @@ Output is:
 pfam_sequences can also obtain all GO terms which users can find on pfam family website. They are represented as a set of string GO terms.
 To get GO terms of the family:
 ```python3
-globin_go = go_terms(’PF00042’)
+globin_go = go_terms('PF00042')
 print(globin_go)
 ```
 
@@ -105,7 +105,7 @@ for other useful functions check the documentation of the xfam_to module.
 
 As mentioned above, we can also download family data to the object as follows: 
 ```python3
-Globin = PfamFamily(‘PF00042’)
+Globin = PfamFamily('PF00042')
 ```
 
 let's see all information stored in this object
