@@ -1,6 +1,18 @@
 
 All used/downloaded files in this tutorial are deposed in folder "data". Outputs are deposed in folder data/outs.
 
+If you use package installed by pip the easiest way to import package would be:
+ 
+```python3
+from pars import *
+```
+If you use the code directly downloaded from github it could be needed to import particular module for example:
+
+```python3
+from pars import hammer_to_object
+hmmObj = hammer_to_object.file_to_object("data/PF00042.hmm")
+```
+
 
 ## Download pfam/rfam info
 
