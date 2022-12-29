@@ -220,20 +220,18 @@ Output:
 ### Downloading and modifying HMM files
 For downloading hmm profiles you can use the same csv file as for clans/families downloading. For downloading hmm profiles you can use also a file with only the first column with family names. The header is obligatory. 
 ```python3
-import hmm_download
-list = hmm_download.load_data("data/pfam-seq.csv")
-families = hmm_download.get_names(list)
-hmm_download.download_hmm(families, "hmm_folder")
+list = load_data("data/pfam-seq.csv")
+families = get_names(list)
+download_hmm(families, "hmm_folder")
 ```
 You can download hmm profiles of a few families directly from a list of Pfam accession numbers.
 ```python3
 family = ["PF00042", "PF00002"] #globin and 7tm_2 pfam accession numbers
-hmm_download.download_hmm(family, "hmm_folder")
+download_hmm(family, "hmm_folder")
 ```
 The hmm profile flat file downloaded from Pfam could be wrapped into an object. The method get_length() returns the number of positions in the profile (the initial probabilities are counted). 
 ```python3
-import hammer_to_object
-hmmObj = hammer_to_object.file_to_object("hmm_folder/PF00042.hmm")
+hmmObj = file_to_object("hmm_folder/PF00042.hmm")
 print(hmmObj.get_length())
 ```
 The output of the code above.
@@ -288,26 +286,23 @@ hmmObj.file_format("hmm_folder/test.hmm")
 ### Search by hmmsearch and hmmerscan and automatisation
 For basic analysis, by hmmsearch you can use the following command. To use more parameters see the documentation.  
 ```python3
-import hmmer_command
+
 hmmer_command.hmmsearch(o="out/hem.hmmsearchout", hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
 ```
 For basic analysis by hmmscan first prepare files by hmmpress, the use hmmscan as in the example. To use more parameters see the documentation.  
 ```python3
-import hmmer_command
 #prepare files
-hmmer_command.hmmpress(path="hmmpress", hmm_file="hmm_folder/PF00042.hmm")
+hmmpress(path="hmmpress", hmm_file="hmm_folder/PF00042.hmm")
 #perform analisys
-hmmer_command.hmmscan(o="out/hem.hmmscanout", hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
+hmmscan(o="out/hem.hmmscanout", hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
 ```
 We can also perform the automatic analysis: all hmm files vs all fasta files. For using mode search type the following lines. 
 In the folder example_hmm are files: PF00042.hmm and PF00002.hmm, and in folder example_fasta are files: example_gprot.fasta and example_hem.fasta which you can easily find in the data folder. Outputs as always are in data/outs.  
 ```python3
-import hmm_autosearch
-hmm_autosearch.automatic_search("hmm_folder", "fasta_folder", "outsearch", "search")
+automatic_search("hmm_folder", "fasta_folder", "outsearch", "search")
 ```
 For scan mode, you can use the following command. This function includes preparing files for the hmmscan by hmmpress.
 ```python3
-import hmm_autosearch
-hmm_autosearch.automatic_search("hmm_folder", "fasta_folder", "outscan", "scan")
+automatic_search("hmm_folder", "fasta_folder", "outscan", "scan")
 ```
 
