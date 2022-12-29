@@ -61,7 +61,7 @@ Output is:
 **GO terms**
 
 pfam_sequences can also obtain all GO terms which users can find on pfam family website. They are represented as a set of string GO terms.
-To get GO terms fot he family:
+To get GO terms of the family:
 ```python3
 globin_go = go_terms(’PF00042’)
 print(globin_go)
