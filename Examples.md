@@ -39,7 +39,7 @@ The result is fully compatible with the [SeqIO package](https://biopython.org/wi
 Similar to the pfam sequences the tree of the family can be downloaded in the Phylo format from Biopython package. Users can specify if they wish to download the newick format into the file.
 To download the tree of the globin family:
 ```python3
-globin_tree = family_tree(‘PF00042’)
+globin_tree = family_tree('PF00042')
 ```
 
 The result is fully compatible with the [Phylo package](https://biopython.org/wiki/Phylo)
