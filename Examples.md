@@ -287,7 +287,7 @@ hmmObj.file_format("hmm_folder/test.hmm")
 For basic analysis, by hmmsearch you can use the following command. To use more parameters see the documentation.  
 ```python3
 
-hmmer_command.hmmsearch(o="out/hem.hmmsearchout", hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
+hmmsearch(o="out/hem.hmmsearchout", hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
 ```
 For basic analysis by hmmscan first prepare files by hmmpress, the use hmmscan as in the example. To use more parameters see the documentation.  
 ```python3
