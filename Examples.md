@@ -296,7 +296,12 @@ The modified (or not) object could be written into a file for further analysis.
 hmmObj.file_format("hmm_folder/test.hmm")
 ```
 ### Search by hmmsearch and hmmerscan and automatisation
-For basic analysis, by hmmsearch you can use the following command. To use more parameters see the documentation.  
+
+Our package also included wrapper for some of HMMER tools. To use following code you need to install HMMER in your workspace. To do so visit: [http://hmmer.org/](http://hmmer.org/).  
+
+If path to HMMER tool is not like default, remember to use the path parameter. To use more parameters see the documentation.  
+For basic analysis by hmmsearch you can use the following command.
+
 ```python3
 
 hmmsearch(o="out/hem.hmmsearchout", hmm_file="hmm_folder/PF00042.hmm", fasta_file="fasta_folder/example_hem.fasta")
